@@ -1,0 +1,64 @@
+
+header {
+  padding: 10px 80px;
+  height: 60px;
+  background-color: white;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  position: relative;
+
+}
+
+.logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 260px;
+  background-color: white;
+  font-weight: bold;
+  font-size: 20px;
+  color: rgb(62, 62, 62);
+}
+
+
+.user {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  gap: 20px;
+}
+
+.user-info {
+  display: inherit;
+  flex-direction: column;
+  font-size: 15px;
+  color: grey;
+}
+
+.user button {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+.user img {
+  max-width: 30px;
+}
+
+
+.logo button {
+  padding: 0;
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;  /* espaço entre botão e logo */
+  display: flex;
+  align-items: center;
+}
+

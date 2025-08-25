@@ -1,0 +1,81 @@
+* {
+  color: rgb(88, 88, 88);
+}
+
+main {
+  margin: 50px auto;
+  max-width: 1300px;
+  height: 40rem;
+  border: 1px solid grey;
+  background-color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+  border-radius: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  gap: 20px;
+}
+
+.main-form  {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+
+.block span {
+  font-size: 12px;
+}
+
+.cat-info span {
+  font-weight: bold;
+}
+
+
+.submit-btn {
+  width: 150px;
+  height: 30px;
+  border: 0.5px solid grey;
+  border-radius: 5px;
+  background-color: green;
+  color: white;
+
+}
+
+
+.initial {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  padding: 40px;
+}
+
+
+
+input, select {
+  width: 400px;
+  height: 20px;
+  border: 1px solid rgb(180, 178, 178);
+  border-radius: 5px;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

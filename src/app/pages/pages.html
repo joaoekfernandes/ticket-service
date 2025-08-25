@@ -1,0 +1,26 @@
+<app-navbar></app-navbar>
+<main *ngIf="showMenu">
+  <button (click)="navigateTo('/new-ticket')" style="background-color: rgb(40, 204, 40);">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span>New Ticket</span>
+      <img src="assets/imagens/add.png">
+    </div>
+  </button>
+
+  <button (click)="navigateTo('/opened-tickets')" style="background-color: rgb(66, 155, 214);">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span>Opened Tickets</span>
+      <img src="assets/imagens/folder.png">
+    </div>
+  </button>
+
+
+  <button (click)="navigateTo('/closed-tickets')" style="background-color: rgb(243, 81, 81);">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <span>Closed Tickets</span>
+      <img src="assets/imagens/check-mark.png">
+    </div>
+  </button>
+</main>
+
+<router-outlet></router-outlet>

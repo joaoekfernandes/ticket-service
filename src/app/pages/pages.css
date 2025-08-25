@@ -1,0 +1,28 @@
+main {
+  margin: 50px;
+  height: 40rem;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+button {
+  max-height: 70px;
+  width: 300px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  color: white;
+
+}
+
+
+button span {
+  font-size: 20px;
+}
+
+button img {
+  filter: brightness(0) invert(1);
+  max-width: 30px;
+}
+
